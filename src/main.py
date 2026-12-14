@@ -2,7 +2,6 @@ from __future__ import annotations
 
 import asyncio
 from typing import Any
-from urllib.parse import urlparse
 
 import httpx
 from apify import Actor
@@ -51,7 +50,16 @@ async def main() -> None:
         audited_count = 0
         sem = asyncio.Semaphore(5)
 
-        async with httpx.AsyncClient(headers=DEFAULT_HEADERS, proxy=proxy_url, verify=True) as client:
+        client_kwargs: dict[str, Any] = {
+            "headers": DEFAULT_HEADERS,
+            "follow_redirects": True,
+            "timeout": httpx.Timeout(20.0, connect=10.0),
+            "verify": True,
+        }
+        if proxy_url:
+            client_kwargs["proxy"] = proxy_url
+
+        async with httpx.AsyncClient(**client_kwargs) as client:
             async def _audit_domain_seed(seed_url: str) -> None:
                 nonlocal audited_count
                 async with sem:
@@ -88,10 +96,6 @@ async def main() -> None:
                             )
                             await Actor.push_data(sub_rec)
                             audited_count += 1
-                            Actor.log.info(
-                                f"Audited subpage {sub_rec.get('url')} -> Grade {sub_rec.get('grade')} "
-                                f"(Overall={sub_rec.get('overallScore')})"
-                            )
 
             await asyncio.gather(*[_audit_domain_seed(u) for u in start_urls])
 
