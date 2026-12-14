@@ -5,6 +5,7 @@
   "description": "Audit websites for AI Search & LLM Citation Readiness (GEO: GPTBot, ClaudeBot, PerplexityBot, Google-Extended, /llms.txt), Technical On-Page SEO, and JSON-LD Schema.org rich results with 0-100 scores and actionable fixes.",
   "version": "0.0",
   "buildTag": "latest",
+  "categories": ["SEO_TOOLS", "AI", "DEVELOPER_TOOLS"],
   "minMemoryMbytes": 128,
   "defaultMemoryMbytes": 256,
   "maxMemoryMbytes": 1024,
