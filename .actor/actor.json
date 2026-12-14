@@ -1,0 +1,18 @@
+{
+  "actorSpecification": 1,
+  "name": "ai-seo-geo-schema-auditor",
+  "title": "AI Search (GEO), Technical SEO & Schema.org Auditor",
+  "description": "Audit websites for AI Search & LLM Citation Readiness (GEO: GPTBot, ClaudeBot, PerplexityBot, Google-Extended, /llms.txt), Technical On-Page SEO, and JSON-LD Schema.org rich results with 0-100 scores and actionable fixes.",
+  "version": "0.0",
+  "buildTag": "latest",
+  "minMemoryMbytes": 128,
+  "defaultMemoryMbytes": 256,
+  "maxMemoryMbytes": 1024,
+  "dockerfile": "../Dockerfile",
+  "readme": "../README.md",
+  "input": "./input_schema.json",
+  "output": "./output_schema.json",
+  "storages": {
+    "dataset": "./dataset_schema.json"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "actorOutputSchemaVersion": 1,
+  "title": "AI Search (GEO), Technical SEO & Schema.org Audit Output",
+  "properties": {
+    "results": {
+      "type": "string",
+      "title": "GEO, Technical SEO & Schema.org Audit Dataset",
+      "template": "{{links.apiDefaultDatasetUrl}}/items"
+    }
+  }
+}

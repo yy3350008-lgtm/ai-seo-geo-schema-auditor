@@ -1,0 +1,78 @@
+{
+  "actorSpecification": 1,
+  "fields": {},
+  "views": {
+    "overview": {
+      "title": "GEO & Technical SEO Audit Overview",
+      "transformation": {
+        "fields": [
+          "url",
+          "grade",
+          "overallScore",
+          "geoScore",
+          "seoScore",
+          "statusCode",
+          "responseTimeMs",
+          "hasLlmsTxt",
+          "allowedAiBotsCount",
+          "schemaTypes",
+          "criticalIssuesCount",
+          "warningIssuesCount"
+        ]
+      },
+      "display": {
+        "component": "table",
+        "properties": {
+          "url": {
+            "label": "Audited URL",
+            "format": "link"
+          },
+          "grade": {
+            "label": "Grade",
+            "format": "text"
+          },
+          "overallScore": {
+            "label": "Overall (0-100)",
+            "format": "number"
+          },
+          "geoScore": {
+            "label": "GEO / AI Score",
+            "format": "number"
+          },
+          "seoScore": {
+            "label": "Tech SEO Score",
+            "format": "number"
+          },
+          "statusCode": {
+            "label": "HTTP",
+            "format": "number"
+          },
+          "responseTimeMs": {
+            "label": "Latency (ms)",
+            "format": "number"
+          },
+          "hasLlmsTxt": {
+            "label": "llms.txt",
+            "format": "boolean"
+          },
+          "allowedAiBotsCount": {
+            "label": "AI Bots Allowed (/10)",
+            "format": "number"
+          },
+          "schemaTypes": {
+            "label": "Schema.org Types",
+            "format": "array"
+          },
+          "criticalIssuesCount": {
+            "label": "Critical Issues",
+            "format": "number"
+          },
+          "warningIssuesCount": {
+            "label": "Warnings",
+            "format": "number"
+          }
+        }
+      }
+    }
+  }
+}
