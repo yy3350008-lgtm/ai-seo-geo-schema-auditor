@@ -1,0 +1,12 @@
+{
+  "page-geo-seo-audited": {
+    "eventTitle": "AI Search (GEO), Technical SEO & Schema.org Page Audit",
+    "eventDescription": "Charged per URL audited for AI crawler readiness (GPTBot, OAI-SearchBot, ClaudeBot, PerplexityBot, Google-Extended, /llms.txt), on-page SEO, and JSON-LD Schema.org rich results ($5.00 per 1,000 pages).",
+    "eventPriceUsd": 0.005
+  },
+  "broken-link-health-scan": {
+    "eventTitle": "Live Outbound Broken-Link Health Verification",
+    "eventDescription": "Charged per audited page when checkBrokenLinks is enabled to verify live HTTP status codes across outbound page links ($1.00 per 1,000 pages).",
+    "eventPriceUsd": 0.001
+  }
+}

@@ -34,3 +34,12 @@ Audit any list of URLs or domains for **Generative Engine Optimization (GEO — 
   "warningIssuesCount": 1
 }
 ```
+
+## Transparent Pay-Per-Event (PPE) Pricing
+
+| Event | Unit Price | Per 1,000 Units | When Charged |
+| --- | --- | --- | --- |
+| `page-geo-seo-audited` | `$0.005` | `$5.00` | Per URL audited for AI Search (GEO), Technical SEO & Schema.org rich results |
+| `broken-link-health-scan` | `$0.001` | `$1.00` | Per page when live outbound broken-link verification (`checkBrokenLinks`) is enabled |
+
+Every run outputs `BILLING_TELEMETRY.json` to Key-Value Store and automatically enforces your `Maximum cost per run` budget limit.
