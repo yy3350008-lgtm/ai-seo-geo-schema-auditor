@@ -43,3 +43,44 @@ Audit any list of URLs or domains for **Generative Engine Optimization (GEO — 
 | `broken-link-health-scan` | `$0.001` | `$1.00` | Per page when live outbound broken-link verification (`checkBrokenLinks`) is enabled |
 
 Every run outputs `BILLING_TELEMETRY.json` to Key-Value Store and automatically enforces your `Maximum cost per run` budget limit.
+
+## Quick Start: API & MCP Agent Integration
+
+### 1. Call via Python (`apify-client`)
+```python
+from apify_client import ApifyClient
+
+client = ApifyClient("YOUR_APIFY_API_TOKEN")
+run = client.actor("ponderable_zeitgeist/ai-seo-geo-schema-auditor").call(run_input={
+  "startUrls": [
+    {
+      "url": "https://apify.com"
+    }
+  ],
+  "maxPages": 3,
+  "checkBrokenLinks": true
+})
+
+for item in client.dataset(run["defaultDatasetId"]).iterate_items():
+    print(item)
+```
+
+### 2. Connect directly to Claude Desktop, Cursor, or Windsurf via Apify MCP
+Every input field is strictly typed for zero-hallucination AI Agent tool calling via `https://mcp.apify.com`:
+```json
+{
+  "mcpServers": {
+    "apify-ai-seo-geo-schema-auditor": {
+      "url": "https://mcp.apify.com/sse?actors=ponderable_zeitgeist/ai-seo-geo-schema-auditor",
+      "headers": {
+        "Authorization": "Bearer YOUR_APIFY_API_TOKEN"
+      }
+    }
+  }
+}
+```
+
+### 3. Scheduled Automation & Custom Enterprise Pipelines
+- **n8n / Make / Zapier Webhooks**: Pair with Apify Schedules to push structured JSON alerts directly into Slack, HubSpot, Salesforce, Clay, or Airtable.
+- **Search Tags**: AI SEO audit tool, Generative Engine Optimization (GEO) checker, GPTBot ClaudeBot PerplexityBot crawler readiness, llms.txt validator, JSON-LD Schema.org & technical SEO scraper.
+

@@ -13,6 +13,11 @@
         {
           "url": "https://apify.com"
         }
+      ],
+      "default": [
+        {
+          "url": "https://apify.com"
+        }
       ]
     },
     "crawlInternalPages": {
