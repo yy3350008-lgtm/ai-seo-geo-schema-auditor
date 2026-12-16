@@ -1,11 +1,15 @@
 {
   "actorSpecification": 1,
   "name": "ai-seo-geo-schema-auditor",
-  "title": "AI Search (GEO), Technical SEO & Schema.org Auditor",
-  "description": "Audit websites for AI Search & LLM Citation Readiness (GEO: GPTBot, ClaudeBot, PerplexityBot, Google-Extended, /llms.txt), Technical On-Page SEO, and JSON-LD Schema.org rich results with 0-100 scores and actionable fixes.",
+  "title": "AI SEO, GEO (ChatGPT/Perplexity), llms.txt & Schema Audit",
+  "description": "Audit URLs for AI Search citation readiness (GPTBot, ClaudeBot, PerplexityBot, /llms.txt), SEO & JSON-LD ($5/1K). Returns 0-100 GEO/SEO scores, broken-link checks & prioritized fix roadmaps in seconds. Try free!",
   "version": "0.0",
   "buildTag": "latest",
-  "categories": ["SEO_TOOLS", "AI", "DEVELOPER_TOOLS"],
+  "categories": [
+    "SEO_TOOLS",
+    "AI",
+    "DEVELOPER_TOOLS"
+  ],
   "minMemoryMbytes": 128,
   "defaultMemoryMbytes": 256,
   "maxMemoryMbytes": 1024,
