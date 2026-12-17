@@ -2,6 +2,8 @@
 
 Audit any list of URLs or client domains for **AI Search & LLM Citation Readiness (GEO: ChatGPT, Perplexity, Claude & Gemini)**, **Technical On-Page SEO**, **Broken Links**, and **JSON-LD Schema.org Rich Results** at **$5.00 per 1,000 URLs** — powered by fast async HTTP (`256 MB` RAM, zero browser bloat).
 
+> **Free Tier & Zero-Key Local CLI**: Apify's **$5.00/mo free Starter credit** covers **1,000 full AI SEO / GEO page audits/month** (the prefilled 1-Click test costs **~$0.015**). Need an instant single-URL GEO & `/llms.txt` check in Claude Code or Cursor? Run `uvx apify-b2b-rag-mcp-server` or `uvx shopify-price-ai-seo-mcp`, then batch-audit full client sitemaps here on Apify Cloud.
+
 > **Zero-Config 1-Click Test**: Click **Start** to run a complete `0–100` GEO + Technical SEO + Schema.org audit and generate client-ready fix recommendations in seconds.
 
 ## Real Output Sample (Audit Scorecard + JSON)
@@ -64,7 +66,7 @@ from apify_client import ApifyClient
 client = ApifyClient("YOUR_APIFY_API_TOKEN")
 run = client.actor("ponderable_zeitgeist/ai-seo-geo-schema-auditor").call(run_input={
     "startUrls": [{"url": "https://apify.com"}],
-    "maxPages": 3,
+    "maxPagesPerDomain": 3,
     "checkBrokenLinks": True,
 })
 for item in client.dataset(run["defaultDatasetId"]).iterate_items():
@@ -72,3 +74,8 @@ for item in client.dataset(run["defaultDatasetId"]).iterate_items():
 ```
 
 Connect directly to **Claude Desktop, Cursor, Windsurf, or agency reporting pipelines** via Apify MCP (`https://mcp.apify.com/sse?actors=ponderable_zeitgeist/ai-seo-geo-schema-auditor`).
+
+### 1-Command Claude Code CLI Setup
+```bash
+claude mcp add --transport sse apify-ai-seo-geo-schema-auditor "https://mcp.apify.com/sse?actors=ponderable_zeitgeist/ai-seo-geo-schema-auditor" --header "Authorization: Bearer YOUR_APIFY_API_TOKEN"
+```

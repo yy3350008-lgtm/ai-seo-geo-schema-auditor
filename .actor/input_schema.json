@@ -32,7 +32,8 @@
       "description": "Maximum pages audited per domain when crawlInternalPages is enabled.",
       "default": 3,
       "minimum": 1,
-      "maximum": 25
+      "maximum": 25,
+      "prefill": 3
     },
     "checkBrokenLinks": {
       "title": "Verify Internal Links for 4xx/5xx Errors",
@@ -46,7 +47,8 @@
       "description": "Maximum unique internal links sampled per page when checkBrokenLinks is enabled.",
       "default": 10,
       "minimum": 1,
-      "maximum": 40
+      "maximum": 40,
+      "prefill": 15
     },
     "proxyConfiguration": {
       "title": "Proxy Configuration",
