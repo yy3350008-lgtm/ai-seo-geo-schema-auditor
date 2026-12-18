@@ -1,4 +1,4 @@
-# AI SEO, GEO (ChatGPT/Perplexity), llms.txt & Schema Audit
+# AI SEO, GEO (ChatGPT/Perplexity) & llms.txt Auditor
 
 Audit any list of URLs or client domains for **AI Search & LLM Citation Readiness (GEO: ChatGPT, Perplexity, Claude & Gemini)**, **Technical On-Page SEO**, **Broken Links**, and **JSON-LD Schema.org Rich Results** at **$5.00 per 1,000 URLs** — powered by fast async HTTP (`256 MB` RAM, zero browser bloat).
 

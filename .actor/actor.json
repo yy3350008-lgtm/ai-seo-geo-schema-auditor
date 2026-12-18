@@ -1,8 +1,8 @@
 {
   "actorSpecification": 1,
   "name": "ai-seo-geo-schema-auditor",
-  "title": "AI SEO, GEO (ChatGPT/Perplexity), llms.txt & Schema Audit",
-  "description": "Audit URLs for AI Search citation readiness (GPTBot, ClaudeBot, PerplexityBot, /llms.txt), SEO & JSON-LD ($5/1K). Returns 0-100 GEO/SEO scores, broken-link checks & prioritized fix roadmaps in seconds. Try free!",
+  "title": "AI SEO, GEO (ChatGPT/Perplexity) & llms.txt Auditor",
+  "description": "Audit websites for AI Search citation readiness (GPTBot, ClaudeBot, PerplexityBot, /llms.txt), technical on-page SEO, broken links & JSON-LD Schema.org ($5.00/1K URLs — 1,000 free/mo). Returns 0-100 GEO/SEO scores and prioritized client fix roadmaps.",
   "version": "0.0",
   "buildTag": "latest",
   "categories": [
